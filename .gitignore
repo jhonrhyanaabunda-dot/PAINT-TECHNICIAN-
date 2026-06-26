@@ -1,0 +1,6 @@
+# Source/master videos — not used by the deployed site
+videos/_originals/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
